@@ -41,7 +41,7 @@
 
 ```powershell
 # 1) 直接装 npm 包（推荐）
-plugin_manager install_bundle --target dsh-last-model-switch
+plugin_manager install_bundle --target dsh-last-model-switch@1.0.0
 
 # 2) 插件市场 / Discover 里搜「上一个模型」
 

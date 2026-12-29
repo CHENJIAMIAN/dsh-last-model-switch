@@ -41,7 +41,7 @@ Published on npm as `dsh-last-model-switch@1.0.0`. Pick one of three ways:
 
 ```powershell
 # 1) Install the npm package (recommended)
-plugin_manager install_bundle --target dsh-last-model-switch
+plugin_manager install_bundle --target dsh-last-model-switch@1.0.0
 
 # 2) Search for "Previous model" in the plugin market / Discover
 
