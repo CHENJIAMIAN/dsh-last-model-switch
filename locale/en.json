@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Previous model",
+    "description": "One button in the composer toolbar: click it to switch back to the previously used model of the current session, toggling between the two most recent models and restoring the reasoning level that model was last used with.",
+    "detail": "docs/DETAIL.md"
+  }
+}
