@@ -37,11 +37,11 @@ It reads and writes the same per-session model directory as the built-in model m
 
 ## Install
 
-Published on npm as `dsh-last-model-switch@1.0.0`. Pick one of three ways:
+Published on npm as `dsh-last-model-switch@1.0.1`. Pick one of three ways:
 
 ```powershell
 # 1) Install the npm package (recommended)
-plugin_manager install_bundle --target dsh-last-model-switch@1.0.0
+plugin_manager install_bundle --target dsh-last-model-switch@1.0.1
 
 # 2) Search for "Previous model" in the plugin market / Discover
 
@@ -52,7 +52,7 @@ plugin_manager install_bundle --target D:\GithubRepository\dsh-last-model-switch
 Or from the command line:
 
 ```powershell
-dsh plugin --profile desktop add dsh-last-model-switch@1.0.0
+dsh plugin --profile desktop add dsh-last-model-switch@1.0.1
 ```
 
 Refresh the page once after installing (the browser half is plain JS, with no build step).
@@ -86,7 +86,7 @@ Styling uses only DSH theme variables (`--dsw-alias-*`), so it follows light and
 
 ## Compatibility
 
-`engines.dsh` is declared as `>=0.2.2-rc.5 <0.4.0`.
+`engines.dsh` is declared as `>=0.2.2-rc.5 <0.5.0` (covers DSH 0.4.x; under 0.4.1-alpha.1 the `conversation.input.left` slot, `modelDirectories`, and `session.selectModel` were checked to still exist).
 
 ### Verification status (stated honestly)
 

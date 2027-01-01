@@ -2,7 +2,7 @@
 export const name = 'dsh-last-model-switch'
 
 /** Matches package.json. */
-export const VERSION = '1.0.0'
+export const VERSION = '1.0.1'
 
 /**
  * Host entry: nothing to do here — the button lives in the browser half.

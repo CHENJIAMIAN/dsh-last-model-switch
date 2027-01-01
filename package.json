@@ -1,6 +1,6 @@
 {
   "name": "dsh-last-model-switch",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "One button in the DSH composer toolbar: click it to switch back to the previously used model of the current session, toggling between the two most recent models. 在输入框工具行加一个按钮，点一下切回上一个使用的模型，在最近两个模型之间来回切换。",
   "author": "CHENJIAMIAN",
@@ -26,7 +26,7 @@
     "ui"
   ],
   "engines": {
-    "dsh": ">=0.2.2-rc.5 <0.4.0"
+    "dsh": ">=0.2.2-rc.5 <0.5.0"
   },
   "publishConfig": {
     "access": "public"

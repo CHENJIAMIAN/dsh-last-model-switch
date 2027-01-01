@@ -37,11 +37,11 @@
 
 ## 装
 
-已发布到 npm：`dsh-last-model-switch@1.0.0`。三种装法任选：
+已发布到 npm：`dsh-last-model-switch@1.0.1`。三种装法任选：
 
 ```powershell
 # 1) 直接装 npm 包（推荐）
-plugin_manager install_bundle --target dsh-last-model-switch@1.0.0
+plugin_manager install_bundle --target dsh-last-model-switch@1.0.1
 
 # 2) 插件市场 / Discover 里搜「上一个模型」
 
@@ -52,7 +52,7 @@ plugin_manager install_bundle --target D:\GithubRepository\dsh-last-model-switch
 也可以走命令行：
 
 ```powershell
-dsh plugin --profile desktop add dsh-last-model-switch@1.0.0
+dsh plugin --profile desktop add dsh-last-model-switch@1.0.1
 ```
 
 装完**刷新一次页面**（浏览器半区是纯 JS，没有构建步骤）。
@@ -86,7 +86,7 @@ dsh plugin --profile desktop add dsh-last-model-switch@1.0.0
 
 ## 兼容性
 
-`engines.dsh` 声明为 `>=0.2.2-rc.5 <0.4.0`。
+`engines.dsh` 声明为 `>=0.2.2-rc.5 <0.5.0`（覆盖 DSH 0.4.x；0.4.1-alpha.1 下已核对所用 `conversation.input.left`、`modelDirectories`、`session.selectModel` 仍在）。
 
 ### 验证状态（如实说明）
 
